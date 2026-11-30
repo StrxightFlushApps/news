@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-11-28T09:55:00Z",
+  "updated": "2026-11-30T09:45:00Z",
   "items": [
+    {
+      "id": "2026-11-29-vehicle-simulation-rewrite",
+      "title": "Rockstar rewrote the vehicle simulation for every vehicle type in GTA VI",
+      "summary": "Technical director Ben Lyons says every vehicle type got a new simulation for more detail and realism.",
+      "body": "Rockstar technical director Ben Lyons told GamesRadar+ that the team \"completely rewrote the vehicle simulation for every vehicle type\" to add detail, realism and believability. Aircraft now simulate each air foil, propeller, control surface and engine type, all affected by cloud turbulence and weather. Damage can also hit individual parts of an aircraft, which players have to fight against to avoid crashing.",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+      "date": "2026-11-29",
+      "badge": "official"
+    },
     {
       "id": "2026-11-27-alinea-week-one-53m",
       "title": "GTA VI passes an estimated 53 million copies in its first week",
