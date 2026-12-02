@@ -1,7 +1,27 @@
 {
   "version": 3,
-  "updated": "2026-11-30T09:45:00Z",
+  "updated": "2026-12-02T10:54:20Z",
   "items": [
+    {
+      "id": "2026-12-01-map-built-for-future-content",
+      "title": "Rockstar says GTA VI's map was built with room for future content",
+      "summary": "VP of design Stephen Donkin says some areas of Leonida are kept open for future gameplay or story needs.",
+      "body": "Rockstar's VP of design Stephen Donkin told Kotaku that the GTA VI map \"has been built for the long term,\" with a few areas that give the team options \"should we have a gameplay or narrative need for them.\" Separately, Bloomberg's Jason Schreier said Rockstar told him it plans \"sideways expansion\" to add more content faster, a report Rockstar has not announced itself (not confirmed). No DLC or GTA Online release has been announced.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+      "date": "2026-12-01",
+      "badge": "official"
+    },
+    {
+      "id": "2026-11-30-title-update-01-003-000",
+      "title": "GTA VI update 01.003.000 fixes more than 100 bugs, including story blockers",
+      "summary": "Rockstar's second post-launch update fixes progress blockers, stuck weather, crashes and the Chapter 3 character-switch softlock.",
+      "body": "Rockstar released update 01.003.000 (Title Update 930.087.001) for GTA VI on PS5 and Xbox Series X|S on November 30, with more than 100 fixes. It fixes many issues that blocked story progress, including a Chapter 3 bug that stopped players from switching characters after \"Missing Tourists,\" plus weather that stayed stuck, crashes and black screens. The patch also removes a phone trick that let players force a first-person view.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
+      "date": "2026-11-30",
+      "badge": "official"
+    },
     {
       "id": "2026-11-29-vehicle-simulation-rewrite",
       "title": "Rockstar rewrote the vehicle simulation for every vehicle type in GTA VI",
