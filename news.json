@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-12-02T10:54:20Z",
+  "updated": "2026-12-04T08:27:29Z",
   "items": [
+    {
+      "id": "2026-12-02-take-two-pc-commercial-release",
+      "title": "Take-Two's takedown notices mention a \"commercial release\" of GTA VI on PC",
+      "summary": "DMCA notices against unofficial PC ports refer to Take-Two's own commercial release, but no PC version has been announced (not confirmed).",
+      "body": "On December 1, Take-Two filed DMCA takedowns on GitHub against unofficial GTA VI PC port projects, affecting more than 7,800 repositories including forks. The notices say these ports aim to build a PC version \"prior to Take-Two's commercial release,\" which GamesRadar+ calls the first written acknowledgment of a PC release. Rockstar has not announced a PC version or a date (not confirmed).",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "date": "2026-12-02",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-01-map-built-for-future-content",
       "title": "Rockstar says GTA VI's map was built with room for future content",
