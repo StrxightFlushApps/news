@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-12-04T08:27:29Z",
+  "updated": "2026-12-06T09:33:13Z",
   "items": [
+    {
+      "id": "2026-12-04-bnf-development-archive",
+      "title": "Rockstar donates a GTA VI development archive to the National Library of France",
+      "summary": "Internal documents, sketches and working versions from GTA VI's development will be preserved at the Bibliothèque nationale de France.",
+      "body": "Rockstar handed a hard drive with previously unseen GTA VI development documents, sketches and working versions to the National Library of France at an event in Paris on December 3. Rockstar's VP of technology Alex Hadjadj called it \"an immense source of pride\" to see the work preserved alongside manuscripts by Victor Hugo, Marcel Proust and Colette. The archive will be open only to researchers, starting in early 2027.",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+      "date": "2026-12-04",
+      "badge": "official"
+    },
     {
       "id": "2026-12-02-take-two-pc-commercial-release",
       "title": "Take-Two's takedown notices mention a \"commercial release\" of GTA VI on PC",
