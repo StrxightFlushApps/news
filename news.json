@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-12-06T09:33:13Z",
+  "updated": "2026-12-09T22:17:45Z",
   "items": [
+    {
+      "id": "2026-12-08-title-update-01-003-001",
+      "title": "GTA VI update 01.003.001 fixes mission blockers, autosaves and a heat haze glitch",
+      "summary": "Rockstar's third post-launch update fixes progress blockers in three story missions, including Fully Catered and The Cartel Heist.",
+      "body": "Rockstar released update 01.003.001 (1.0.3.1 on Xbox) for GTA VI on PS5 and Xbox Series X|S on December 8. Its headline fixes cover three story missions that could stop players from progressing: Fully Catered, which could appear twice in the mission list and crash on completion; Power Play, where players could not photograph the objective items or flip the whiteboard; and The Cartel Heist, where the explosive bags could go missing from the van after dying. The update also improves autosaves and fixes a heat haze graphics issue, player models appearing merged or invisible, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, Wanted levels not being applied correctly, LOD pops and in-game text in several languages.",
+      "source": "Game Informer",
+      "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model",
+      "date": "2026-12-08",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-04-bnf-development-archive",
       "title": "Rockstar donates a GTA VI development archive to the National Library of France",
