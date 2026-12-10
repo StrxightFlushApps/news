@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-12-09T22:17:45Z",
+  "updated": "2026-12-10T10:08:24Z",
   "items": [
+    {
+      "id": "2026-12-09-ign-gamespot-goty",
+      "title": "GTA VI wins Game of the Year at IGN and GameSpot",
+      "summary": "IGN named GTA VI its Best Game of 2026 with 89.7% of its staff vote, after GameSpot made it its Game of the Year.",
+      "body": "GameSpot named Grand Theft Auto VI its Game of the Year 2026 on December 8, calling it a masterpiece. A day later, IGN's staff vote picked it as the Best Game of 2026 with 89.7% of the vote. These are editorial awards and not confirmed by Rockstar.",
+      "source": "IGN",
+      "url": "https://in.ign.com/grand-theft-auto-vi/279031/the-best-game-of-2026",
+      "date": "2026-12-09",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-08-title-update-01-003-001",
       "title": "GTA VI update 01.003.001 fixes mission blockers, autosaves and a heat haze glitch",
@@ -10,7 +20,7 @@
       "source": "Game Informer",
       "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model",
       "date": "2026-12-08",
-      "badge": "reported"
+      "badge": "official"
     },
     {
       "id": "2026-12-04-bnf-development-archive",
