@@ -1,7 +1,27 @@
 {
   "version": 3,
-  "updated": "2026-12-10T10:08:24Z",
+  "updated": "2026-12-12T10:14:28Z",
   "items": [
+    {
+      "id": "2026-12-11-game-awards-goty",
+      "title": "GTA VI wins Game of the Year and seven more awards at The Game Awards 2026",
+      "summary": "GTA VI won seven of its eight nominations at The Game Awards, losing only Best Art Direction, plus the fan-voted Players' Voice.",
+      "body": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on December 10. It also took Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure, the fan-voted Players' Voice award and Best Performance for Manni L. Perez as Lucia. Rockstar co-studio head Rob Nelson accepted the trophy on stage, but Rockstar has not published its own announcement yet (not confirmed).",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+      "date": "2026-12-11",
+      "badge": "reported"
+    },
+    {
+      "id": "2026-12-10-alinea-60m-three-weeks",
+      "title": "GTA VI passes an estimated 60 million copies in three weeks",
+      "summary": "Alinea Analytics estimates GTA VI has sold about 60 million copies in its first 21 days (not confirmed).",
+      "body": "A new Alinea Analytics estimate puts GTA VI at about 60 million copies sold in its first three weeks, which would make it the 10th best-selling game ever, ahead of Animal Crossing: New Horizons. GTA V took 869 days to reach the same number. Take-Two has not shared any GTA VI sales figures since November 20 (not confirmed).",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "date": "2026-12-10",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-09-ign-gamespot-goty",
       "title": "GTA VI wins Game of the Year at IGN and GameSpot",
@@ -71,16 +91,6 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
       "date": "2026-11-29",
       "badge": "official"
-    },
-    {
-      "id": "2026-11-27-alinea-week-one-53m",
-      "title": "GTA VI passes an estimated 53 million copies in its first week",
-      "summary": "Alinea Analytics estimates 53 million copies and $4.7 billion in revenue one week after launch (not confirmed).",
-      "body": "According to estimates from Alinea Analytics reported by Polygon, GTA VI sold about 53 million copies in the week after its November 19 launch, worth around $4.7 billion. The firm says more than 75% of those copies were sold on PS5 and that nearly 7 million players have already logged over 50 hours. Rockstar and Take-Two have not confirmed these figures (not confirmed).",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/",
-      "date": "2026-11-27",
-      "badge": "reported"
     },
     {
       "id": "2026-11-26-criminal-profile-rockstar",
