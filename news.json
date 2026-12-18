@@ -1,7 +1,27 @@
 {
   "version": 3,
-  "updated": "2026-12-16T00:10:20Z",
+  "updated": "2026-12-18T12:30:06Z",
   "items": [
+    {
+      "id": "2026-12-17-circana-us-launch-record",
+      "title": "GTA VI sets US launch sales record in November, Circana reports",
+      "summary": "Analyst firm Circana says GTA VI had the biggest video game launch in US history by dollar sales and is already the best-selling game on PS5 and Xbox Series X|S (not confirmed).",
+      "body": "According to new November 2026 data from analyst firm Circana, Grand Theft Auto VI achieved the largest video game launch in US history by dollar sales. Within its first month, it also became the best-selling game to date on both PlayStation 5 and Xbox Series X|S, helping push total US video game spending to a November record of $7.14 billion (+31% year over year). Rockstar and Take-Two have not commented on Circana's figures (not confirmed).",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+      "date": "2026-12-17",
+      "badge": "reported"
+    },
+    {
+      "id": "2026-12-17-china-livestream-ban",
+      "title": "Major Chinese platforms ban GTA VI livestreams",
+      "summary": "Bilibili and Douyin issued a blanket ban on GTA VI livestreams starting December 12 after complaints over an in-game Taiwan flag (not confirmed).",
+      "body": "Major Chinese video platforms including Bilibili and Douyin banned Grand Theft Auto VI livestreams on December 12, tightening enforcement of China's 2022 directive against streaming unapproved games. Analysts at Niko Partners say user complaints over a Taiwan flag visible in an in-game garage likely triggered the crackdown, despite an estimated 1.6 million copies already sold in China. Rockstar has not commented on the ban (not confirmed).",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "date": "2026-12-17",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-11-game-awards-goty",
       "title": "GTA VI wins Game of the Year and seven more awards at The Game Awards 2026",
