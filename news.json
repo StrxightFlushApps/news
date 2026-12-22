@@ -1,7 +1,17 @@
 {
   "version": 3,
-  "updated": "2026-12-18T12:30:06Z",
+  "updated": "2026-12-22T16:41:41Z",
   "items": [
+    {
+      "id": "2026-12-21-vgc-goty",
+      "title": "VGC Crowns Game of the Year",
+      "summary": "VGC has named Grand Theft Auto VI its Game of the Year 2026, praising it as an unprecedented technical and artistic achievement.",
+      "body": "Video Games Chronicle named Grand Theft Auto VI its Game of the Year 2026 on December 21. Writer Jordan Middler says Rockstar \"overdelivered\" and set the bar to \"unfathomable heights,\" calling the game a technical and artistic achievement unlike anything before it. This is VGC's own editorial award, not confirmed or issued by Rockstar.",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+      "date": "2026-12-21",
+      "badge": "reported"
+    },
     {
       "id": "2026-12-17-circana-us-launch-record",
       "title": "US Launch Sales Record Broken",
