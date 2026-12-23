@@ -10,7 +10,8 @@
       "source": "VGC",
       "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
       "date": "2026-12-21",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-21-vgc-goty.jpg"
     },
     {
       "id": "2026-12-17-circana-us-launch-record",
@@ -20,7 +21,8 @@
       "source": "VGC",
       "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
       "date": "2026-12-17",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-17-circana-us-launch-record.jpg"
     },
     {
       "id": "2026-12-17-china-livestream-ban",
@@ -30,7 +32,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
       "date": "2026-12-17",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-17-china-livestream-ban.jpg"
     },
     {
       "id": "2026-12-11-game-awards-goty",
@@ -40,7 +43,8 @@
       "source": "Polygon",
       "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
       "date": "2026-12-11",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-11-game-awards-goty.jpg"
     },
     {
       "id": "2026-12-10-alinea-60m-three-weeks",
@@ -50,7 +54,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
       "date": "2026-12-10",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-10-alinea-60m-three-weeks.jpg"
     },
     {
       "id": "2026-12-09-ign-gamespot-goty",
@@ -60,7 +65,8 @@
       "source": "IGN",
       "url": "https://in.ign.com/grand-theft-auto-vi/279031/the-best-game-of-2026",
       "date": "2026-12-09",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-09-ign-gamespot-goty.jpg"
     },
     {
       "id": "2026-12-08-title-update-01-003-001",
@@ -70,7 +76,8 @@
       "source": "Game Informer",
       "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model",
       "date": "2026-12-08",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-08-title-update-01-003-001.jpg"
     },
     {
       "id": "2026-12-04-bnf-development-archive",
@@ -80,7 +87,8 @@
       "source": "GamesRadar+",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
       "date": "2026-12-04",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-04-bnf-development-archive.jpg"
     },
     {
       "id": "2026-12-02-take-two-pc-commercial-release",
@@ -90,7 +98,8 @@
       "source": "GamesRadar+",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
       "date": "2026-12-02",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-02-take-two-pc-commercial-release.jpg"
     },
     {
       "id": "2026-12-01-map-built-for-future-content",
@@ -100,7 +109,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
       "date": "2026-12-01",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-01-map-built-for-future-content.jpg"
     },
     {
       "id": "2026-11-30-title-update-01-003-000",
@@ -110,7 +120,8 @@
       "source": "Polygon",
       "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
       "date": "2026-11-30",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-30-title-update-01-003-000.jpg"
     },
     {
       "id": "2026-11-29-vehicle-simulation-rewrite",
@@ -120,7 +131,8 @@
       "source": "GamesRadar+",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
       "date": "2026-11-29",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-29-vehicle-simulation-rewrite.jpg"
     },
     {
       "id": "2026-11-26-criminal-profile-rockstar",
@@ -130,7 +142,8 @@
       "source": "IGN",
       "url": "https://za.ign.com/grand-theft-auto-vi/246322/rockstar-explains-why-it-added-consequences-to-gta-6s-violence-and-crimes",
       "date": "2026-11-26",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-26-criminal-profile-rockstar.jpg"
     },
     {
       "id": "2026-11-23-playstation-biggest-launch",
@@ -140,7 +153,8 @@
       "source": "PlayStation.Blog",
       "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
       "date": "2026-11-23",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-23-playstation-biggest-launch.jpg"
     },
     {
       "id": "2026-11-23-title-update-01-002-002",
@@ -150,7 +164,8 @@
       "source": "Polygon",
       "url": "https://www.polygon.com/gta-6-update-today-ver-01002002-where-is-ps5-xbox-download-size-patch-notes/",
       "date": "2026-11-23",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-23-title-update-01-002-002.jpg"
     },
     {
       "id": "2026-11-19-gta-vi-out-now",
@@ -160,7 +175,8 @@
       "source": "PlayStation.Blog",
       "url": "https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/",
       "date": "2026-11-19",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-19-gta-vi-out-now.jpg"
     },
     {
       "id": "2026-11-19-reviews-metacritic-99",
@@ -170,7 +186,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-is-apparently-everything-rockstar-promised-and-then-some/",
       "date": "2026-11-19",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-19-reviews-metacritic-99.jpg"
     },
     {
       "id": "2026-11-19-sensor-tower-launch-24m",
@@ -180,7 +197,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-has-sold-almost-8-million-copies-so-far-and-ps5-is-dominating-the-split-of-course/",
       "date": "2026-11-19",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-19-sensor-tower-launch-24m.jpg"
     },
     {
       "id": "2026-11-16-weather-channel-forecast",
@@ -190,7 +208,8 @@
       "source": "GamesRadar+",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-is-so-confident-in-gta-6s-weather-system-that-it-has-the-weather-channel-itself-sharing-new-screenshots/",
       "date": "2026-11-16",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-16-weather-channel-forecast.jpg"
     },
     {
       "id": "2026-11-13-macca-and-friends",
@@ -200,7 +219,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-in-game-tv-show-macca-friends-looks-ridiculous-in-the-best-way/",
       "date": "2026-11-13",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-13-macca-and-friends.jpg"
     },
     {
       "id": "2026-11-10-preorder-records-rolling-midnight",
@@ -210,7 +230,8 @@
       "source": "PlayStation.Blog",
       "url": "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/",
       "date": "2026-11-10",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-10-preorder-records-rolling-midnight.jpg"
     },
     {
       "id": "2026-11-09-take-two-development-complete",
@@ -220,7 +241,8 @@
       "source": "Take-Two Interactive",
       "url": "https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/take-two-interactive-software-inc-reports-results-fiscal-4/",
       "date": "2026-11-09",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-11-09-take-two-development-complete.jpg"
     },
     {
       "id": "2026-10-21-narrower-roads-schreier",
@@ -230,7 +252,8 @@
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/gta-6-will-feature-lots-of-small-details-like-red-deads-dynamic-horse-testicle-physics/",
       "date": "2026-10-21",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-21-narrower-roads-schreier.jpg"
     },
     {
       "id": "2026-10-20-weapon-wheel-schreier",
@@ -240,7 +263,8 @@
       "source": "TechRadar",
       "url": "https://www.techradar.com/gaming/rockstar-spent-months-if-not-years-trying-a-million-different-things-that-would-replace-the-weapon-wheel-to-make-loadouts-more-realistic-in-gta-6",
       "date": "2026-10-20",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-20-weapon-wheel-schreier.jpg"
     },
     {
       "id": "2026-10-15-launch-trailer",
@@ -250,7 +274,8 @@
       "source": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer",
       "date": "2026-10-15",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-15-launch-trailer.jpg"
     },
     {
       "id": "2026-10-14-bloomberg-making-of",
@@ -260,7 +285,8 @@
       "source": "Bloomberg",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-undergoing-changes-despite-releasing-next-month-rockstar-boss-says-the-game-is-never-completely-settled/",
       "date": "2026-10-14",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-14-bloomberg-making-of.jpg"
     },
     {
       "id": "2026-10-08-radio-stations",
@@ -270,7 +296,8 @@
       "source": "Rockstar Games Newswire",
       "url": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
       "date": "2026-10-08",
-      "badge": "official"
+      "badge": "official",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-08-radio-stations.jpg"
     },
     {
       "id": "2026-10-06-xbox-cloud",
@@ -280,7 +307,8 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/report/1005859/microsoft-xbox-gta-6-streaming-rights",
       "date": "2026-10-06",
-      "badge": "reported"
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-10-06-xbox-cloud.jpg"
     }
   ]
 }
