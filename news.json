@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "updated": "2026-12-22T16:41:41Z",
+  "updated": "2027-01-01T11:26:06Z",
   "items": [
+    {
+      "id": "2026-12-31-65-million-copies",
+      "title": "65 Million Copies Sold",
+      "summary": "Alinea Analytics estimates GTA VI has sold 65.4 million copies and earned $5.7 billion since launch.",
+      "body": "Alinea also estimates the game made $203.9 million from about 2.5 million PS5 and Xbox copies between December 22 and 28, up 67% on the week before. Boxing Day alone accounted for an estimated 751,000 copies. These are analyst estimates, not confirmed by Take-Two, whose next earnings report should bring official numbers.",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "date": "2026-12-31",
+      "badge": "reported",
+      "imageUrl": "https://strxightflushapps.github.io/news/images/2026-12-31-65-million-copies.jpg"
+    },
     {
       "id": "2026-12-27-sixm-custom-rp-servers",
       "title": "SixM Filing Teases Custom RP Servers",
